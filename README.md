@@ -34,7 +34,7 @@ To listen offline, download the repository as a ZIP, extract it, and open `index
 | [River Terrace 02](Soft02.ogg) | 河湾探索 02 | 3:12 |
 | [River Terrace 03](Soft03.ogg) | 河湾探索 03 | 3:00 |
 | [Full of Life](FullOfLife.ogg) | 生机勃勃 | 2:38 |
-| [Lazy Afternoon](LazyAfternoon.ogg) | 慵懒悠闲 | 3:17 |
-| [Carefree](Carefree.ogg) | 随性悠闲 | 3:17 |
+| [Lazy Afternoon](LazyAfternoon.ogg) | 慵懒午后 | 3:17 |
+| [Carefree](Carefree.ogg) | 无忧无虑 | 3:17 |
 | [Onward](Onward.ogg) | 征程 | 1:37 |
 | [Relic Encounter](Battle.ogg) | 遗迹遭遇战 | 2:37 |
